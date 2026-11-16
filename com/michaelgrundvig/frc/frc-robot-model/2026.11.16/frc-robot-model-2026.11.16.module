@@ -1,0 +1,167 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.michaelgrundvig.frc",
+    "module": "frc-robot-model",
+    "version": "2026.11.16",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "org.wpilib.wpimath",
+          "module": "wpimath-java",
+          "version": {
+            "requires": "2027.0.0-alpha-8"
+          }
+        },
+        {
+          "group": "org.wpilib.wpiunits",
+          "module": "wpiunits-java",
+          "version": {
+            "requires": "2027.0.0-alpha-8"
+          }
+        },
+        {
+          "group": "org.wpilib.wpiutil",
+          "module": "wpiutil-java",
+          "version": {
+            "requires": "2027.0.0-alpha-8"
+          }
+        },
+        {
+          "group": "org.wpilib.fields",
+          "module": "fields-java",
+          "version": {
+            "requires": "2027.0.0-alpha-8"
+          }
+        },
+        {
+          "group": "org.ejml",
+          "module": "ejml-simple",
+          "version": {
+            "requires": "0.46.0"
+          }
+        },
+        {
+          "group": "us.hebi.quickbuf",
+          "module": "quickbuf-runtime",
+          "version": {
+            "requires": "1.4"
+          }
+        },
+        {
+          "group": "io.avaje",
+          "module": "avaje-jsonb",
+          "version": {
+            "requires": "3.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-robot-model-2026.11.16.jar",
+          "url": "frc-robot-model-2026.11.16.jar",
+          "size": 1470050,
+          "sha512": "f160c12e82e3f6bd6320728804df5e8affc652cfc273b842bfdaea557551d5a1f863da63fe1c2cfb252c9d67558b8998816643b5976b0c7126359455cfa01985",
+          "sha256": "22f924b5f1bb74917310315283586beabd9f0c27054d94177e09b013a7e51ee4",
+          "sha1": "f493271eff2c581ecdaa4e343d18f46473b6d1b5",
+          "md5": "57e9b65a60efebfd78508086451a603b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-robot-model-2026.11.16.jar",
+          "url": "frc-robot-model-2026.11.16.jar",
+          "size": 1470050,
+          "sha512": "f160c12e82e3f6bd6320728804df5e8affc652cfc273b842bfdaea557551d5a1f863da63fe1c2cfb252c9d67558b8998816643b5976b0c7126359455cfa01985",
+          "sha256": "22f924b5f1bb74917310315283586beabd9f0c27054d94177e09b013a7e51ee4",
+          "sha1": "f493271eff2c581ecdaa4e343d18f46473b6d1b5",
+          "md5": "57e9b65a60efebfd78508086451a603b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-robot-model-2026.11.16-sources.jar",
+          "url": "frc-robot-model-2026.11.16-sources.jar",
+          "size": 625270,
+          "sha512": "fb0233e10a124684f14cd5c857974c53536f183c7a447738837ae0f9895f8fa44aca2ade1c43aec101e547f87dfcb9e1467dbab9b0a4bf6f8b26d1148062f687",
+          "sha256": "9c23d6edb4f915d9e49c6d3ffe637c5d113456cfcd249fe3b539481c1e8a55f1",
+          "sha1": "255326db47e0dfa053054c52e385899c71d97b9b",
+          "md5": "ca649734c173ae9d1df22ccab2e73065"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-robot-model-2026.11.16-javadoc.jar",
+          "url": "frc-robot-model-2026.11.16-javadoc.jar",
+          "size": 5625185,
+          "sha512": "3daf0fedd98e2f261c135c949b0be63be2004f7edf5b166de7e1ea141dc492018dc4a626e4fa8773ea2d47b8e989e900310c308bd8c6a04913000c880a19cc81",
+          "sha256": "bfe9bb39cd1dcd2cd492cab083438721bd064d1e2b39b6ea4c686b5bff7ad606",
+          "sha1": "d0ea6f2e8c4531f4142fe2a5269c0f8adbf2c801",
+          "md5": "407ab454583e08eadf1fc792701830b9"
+        }
+      ]
+    }
+  ]
+}
