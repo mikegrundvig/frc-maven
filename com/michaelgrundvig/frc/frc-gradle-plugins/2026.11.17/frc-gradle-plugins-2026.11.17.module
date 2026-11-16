@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.michaelgrundvig.frc",
+    "module": "frc-gradle-plugins",
+    "version": "2026.11.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "frc-gradle-plugins-2026.11.17.jar",
+          "url": "frc-gradle-plugins-2026.11.17.jar",
+          "size": 74501,
+          "sha512": "6df3f24ff025d2cd52e29e06ea1fef7e0da91accdf72b2cb019dd55f0e9dfc93ec22781d85755c133511a78c130e34ff239e0f9077af7b9b54c3eec0a52a8062",
+          "sha256": "3db881c0000318d0dbe77484fb6b8c39a6b76e05562c7c378d3be446b9bfe3ec",
+          "sha1": "f8a5b9ae132d41ba3f4790bb14b414913b77282a",
+          "md5": "0b5d713d9ce1bd69fa695f1f047b0780"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-gradle-plugins-2026.11.17.jar",
+          "url": "frc-gradle-plugins-2026.11.17.jar",
+          "size": 74501,
+          "sha512": "6df3f24ff025d2cd52e29e06ea1fef7e0da91accdf72b2cb019dd55f0e9dfc93ec22781d85755c133511a78c130e34ff239e0f9077af7b9b54c3eec0a52a8062",
+          "sha256": "3db881c0000318d0dbe77484fb6b8c39a6b76e05562c7c378d3be446b9bfe3ec",
+          "sha1": "f8a5b9ae132d41ba3f4790bb14b414913b77282a",
+          "md5": "0b5d713d9ce1bd69fa695f1f047b0780"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-gradle-plugins-2026.11.17-sources.jar",
+          "url": "frc-gradle-plugins-2026.11.17-sources.jar",
+          "size": 43241,
+          "sha512": "57e62ae402adcbcb64db15407e40c1fa3f765de2332333cc6bf0f5211896ec5561974dc55c46a1d1f66afbd7b9075bc03b1a32beef7b1100eabdf63797f5df31",
+          "sha256": "d3da32e7bf538972f8a88a58aa42c7068f04e026c87bbbcc48efe96d99aec67a",
+          "sha1": "18541074a868e4fb6a500cd7805fb74875ab39b0",
+          "md5": "78e94c4c29aedd97f15c1d8498617937"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-gradle-plugins-2026.11.17-javadoc.jar",
+          "url": "frc-gradle-plugins-2026.11.17-javadoc.jar",
+          "size": 4198142,
+          "sha512": "fbe852a6292a1bbf31c63ba3072d4eebed87da0cbaad81771898e489e835acd07f3b09d788055413c3774a6c902460c5154c6786604d02e06b18a477e4a82cd7",
+          "sha256": "ec0148fa4b629e4f9926e9a274bc0f5ed7eb1255e10f35ddf49ce0f1e92cf557",
+          "sha1": "1488dd2b752818d85d9f90cd51a0ea04d5f2d119",
+          "md5": "8eeb5eb58560da1d00dfe3dc6e1c3e3c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.michaelgrundvig.frc",
+    "module": "frc-robot-runtime",
+    "version": "2026.11.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-model",
+          "version": {
+            "requires": "2026.11.17"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-localization",
+          "version": {
+            "requires": "2026.11.17"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-simulation",
+          "version": {
+            "requires": "2026.11.17"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-pitwall",
+          "version": {
+            "requires": "2026.11.17"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-visor-client",
+          "version": {
+            "requires": "2026.11.16"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "spotter-manager",
+          "version": {
+            "requires": "0.5.1"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-robot-runtime-2026.11.17.jar",
+          "url": "frc-robot-runtime-2026.11.17.jar",
+          "size": 1008431,
+          "sha512": "6e5c2b75ddcc7a3cdc73f6c28fd0d4afade7f4478c5192bd18b0c0d8cce6850d0af4eee2885a09ff26819ea421ac43439bda56dca5867eefac90ce0fe7e4d664",
+          "sha256": "948b1cc064907bb3a9a483c9c16beba812acd60f227cd7e23ba5fd68c30b3d0c",
+          "sha1": "0949325de504e0b92f7d5f46e48bf97ad9b3e859",
+          "md5": "8963cc5bae4667e90c7cbd7e99037981"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-model",
+          "version": {
+            "requires": "2026.11.17"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-localization",
+          "version": {
+            "requires": "2026.11.17"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-simulation",
+          "version": {
+            "requires": "2026.11.17"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-pitwall",
+          "version": {
+            "requires": "2026.11.17"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-visor-client",
+          "version": {
+            "requires": "2026.11.16"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "spotter-manager",
+          "version": {
+            "requires": "0.5.1"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-robot-runtime-2026.11.17.jar",
+          "url": "frc-robot-runtime-2026.11.17.jar",
+          "size": 1008431,
+          "sha512": "6e5c2b75ddcc7a3cdc73f6c28fd0d4afade7f4478c5192bd18b0c0d8cce6850d0af4eee2885a09ff26819ea421ac43439bda56dca5867eefac90ce0fe7e4d664",
+          "sha256": "948b1cc064907bb3a9a483c9c16beba812acd60f227cd7e23ba5fd68c30b3d0c",
+          "sha1": "0949325de504e0b92f7d5f46e48bf97ad9b3e859",
+          "md5": "8963cc5bae4667e90c7cbd7e99037981"
+        }
+      ]
+    },
+    {
+      "name": "testFixturesApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-runtime",
+          "version": {
+            "requires": "2026.11.17"
+          }
+        },
+        {
+          "group": "org.junit",
+          "module": "junit-bom",
+          "version": {
+            "requires": "6.1.3"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api"
+        },
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.27.7"
+          }
+        },
+        {
+          "group": "com.tngtech.archunit",
+          "module": "archunit",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-simulation",
+          "version": {
+            "requires": "2026.11.17"
+          },
+          "requestedCapabilities": [
+            {
+              "group": "com.michaelgrundvig.frc",
+              "name": "frc-robot-simulation-test-fixtures"
+            }
+          ]
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-localization",
+          "version": {
+            "requires": "2026.11.17"
+          },
+          "requestedCapabilities": [
+            {
+              "group": "com.michaelgrundvig.frc",
+              "name": "frc-localization-test-fixtures"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-robot-runtime-2026.11.17-test-fixtures.jar",
+          "url": "frc-robot-runtime-2026.11.17-test-fixtures.jar",
+          "size": 275325,
+          "sha512": "717109e7909fa3d4d55420973a37448492fcb20e6dd3e797d3feadd85694db85cf5c02cd2e6e07c48d0302acbf7dd870e16012a9dee7a84bd30d0ce00c3f17af",
+          "sha256": "f4d9c4b1c189997fdcfc188840f59da0db800115f695bfb33961e62684362622",
+          "sha1": "e7350d99f7233be49b5a9e79465abd994518a6fb",
+          "md5": "f70a96f58b4e31b7dd5d445f18d7968f"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "name": "frc-robot-runtime-test-fixtures",
+          "version": "2026.11.17"
+        }
+      ]
+    },
+    {
+      "name": "testFixturesRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.junit.platform",
+          "module": "junit-platform-launcher"
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-runtime",
+          "version": {
+            "requires": "2026.11.17"
+          }
+        },
+        {
+          "group": "org.junit",
+          "module": "junit-bom",
+          "version": {
+            "requires": "6.1.3"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api"
+        },
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.27.7"
+          }
+        },
+        {
+          "group": "com.tngtech.archunit",
+          "module": "archunit",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-simulation",
+          "version": {
+            "requires": "2026.11.17"
+          },
+          "requestedCapabilities": [
+            {
+              "group": "com.michaelgrundvig.frc",
+              "name": "frc-robot-simulation-test-fixtures"
+            }
+          ]
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-localization",
+          "version": {
+            "requires": "2026.11.17"
+          },
+          "requestedCapabilities": [
+            {
+              "group": "com.michaelgrundvig.frc",
+              "name": "frc-localization-test-fixtures"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-robot-runtime-2026.11.17-test-fixtures.jar",
+          "url": "frc-robot-runtime-2026.11.17-test-fixtures.jar",
+          "size": 275325,
+          "sha512": "717109e7909fa3d4d55420973a37448492fcb20e6dd3e797d3feadd85694db85cf5c02cd2e6e07c48d0302acbf7dd870e16012a9dee7a84bd30d0ce00c3f17af",
+          "sha256": "f4d9c4b1c189997fdcfc188840f59da0db800115f695bfb33961e62684362622",
+          "sha1": "e7350d99f7233be49b5a9e79465abd994518a6fb",
+          "md5": "f70a96f58b4e31b7dd5d445f18d7968f"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "name": "frc-robot-runtime-test-fixtures",
+          "version": "2026.11.17"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-robot-runtime-2026.11.17-sources.jar",
+          "url": "frc-robot-runtime-2026.11.17-sources.jar",
+          "size": 603049,
+          "sha512": "43665a0c27db681b7df89c88130563bf5238d449eb80f258e1147c6025a3f27ee420b0370b5624f1fe624b8403447e22db84a5ea30c2c36c975ee5997c68fdf5",
+          "sha256": "9b81c0bf3229f2ef2034d5cb2f6124035d36a6facf349000bf57474e34aa5313",
+          "sha1": "cf1c2b4344acf22fda55be235b36d91cfc5abf7d",
+          "md5": "247e15b88238cec199ed0fa6e85ceec3"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-robot-runtime-2026.11.17-javadoc.jar",
+          "url": "frc-robot-runtime-2026.11.17-javadoc.jar",
+          "size": 5040717,
+          "sha512": "37feb46e2ff3a9920d1e4b0b300a09e51e8fe8d78daf16ec587218f82419a20ec8e6bd40520dd4a81421c7e6d3a929cefd1f38fdfd362b5f3f96c952130efc82",
+          "sha256": "e215be41979e396da32f247fb65b6cbf22d25fe6d822c3124298107cb8d4f598",
+          "sha1": "25e069452565eb9a3648704480e128b8c6eb7365",
+          "md5": "fd42865b6591eca49c528c78fa3b3d67"
+        }
+      ]
+    }
+  ]
+}
