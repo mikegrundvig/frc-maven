@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.michaelgrundvig.frc",
+    "module": "frc-visor-client",
+    "version": "2026.11.18",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-visor-client-2026.11.18.jar",
+          "url": "frc-visor-client-2026.11.18.jar",
+          "size": 41018,
+          "sha512": "0a3cc9595e6fcb2d99973364fa6de888396e9663aeb48da1b25f717bbae404a19965560c2fcb8fe6828c3a6ed6b1d5a3a9ebd90dc043870dd4629a4bcddb19cd",
+          "sha256": "17d99c4d72d31cf8309973a237c754c2e9ea99f595e1a8d3ab478e480815844e",
+          "sha1": "1a453999e0fdec05fdd29589892cdeeec00e73b3",
+          "md5": "501af4c4517e84850b725476129a6f64"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-visor-client-2026.11.18.jar",
+          "url": "frc-visor-client-2026.11.18.jar",
+          "size": 41018,
+          "sha512": "0a3cc9595e6fcb2d99973364fa6de888396e9663aeb48da1b25f717bbae404a19965560c2fcb8fe6828c3a6ed6b1d5a3a9ebd90dc043870dd4629a4bcddb19cd",
+          "sha256": "17d99c4d72d31cf8309973a237c754c2e9ea99f595e1a8d3ab478e480815844e",
+          "sha1": "1a453999e0fdec05fdd29589892cdeeec00e73b3",
+          "md5": "501af4c4517e84850b725476129a6f64"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-visor-client-2026.11.18-sources.jar",
+          "url": "frc-visor-client-2026.11.18-sources.jar",
+          "size": 31416,
+          "sha512": "f7fc1e5dd3381a06067cad01c4ac06bacbe9c494314fb7479e61788464faddb8ca0dcd3cb6fbc7f8bea28e766c9c77fd0ef92a0c249384929384478e0a99da22",
+          "sha256": "f9c6aac9ef1bae25e826123725c33453890d209f58498a3f50f16194dfcad474",
+          "sha1": "17db4df2520036f64febd60ad5954ef17adb433a",
+          "md5": "a040afd611eaffb56fa92195ebdfca5e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-visor-client-2026.11.18-javadoc.jar",
+          "url": "frc-visor-client-2026.11.18-javadoc.jar",
+          "size": 4233681,
+          "sha512": "a4bdaece33a576a51efaf6f8988e5cacc3edc6d6fc1974cd500446e8c562a3082f93c88dc2120b78d751c9ffdbab9aa4f30debf061756200ee55929b3166a575",
+          "sha256": "c3de3212437ce78613a98517a1b3d67262df6155e5aaa9c651350e44152382ba",
+          "sha1": "cae096c7876f2f4475ab9909a642801394d69187",
+          "md5": "13106647d6fa14210c612101a823a504"
+        }
+      ]
+    }
+  ]
+}
