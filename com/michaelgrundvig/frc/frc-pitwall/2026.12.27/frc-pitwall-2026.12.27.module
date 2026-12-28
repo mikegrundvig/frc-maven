@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.michaelgrundvig.frc",
+    "module": "frc-pitwall",
+    "version": "2026.12.27",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-model",
+          "version": {
+            "requires": "2026.12.27"
+          }
+        },
+        {
+          "group": "org.wpilib.wpiunits",
+          "module": "wpiunits-java",
+          "version": {
+            "requires": "2027.1-1.0-beta"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-pitwall-2026.12.27.jar",
+          "url": "frc-pitwall-2026.12.27.jar",
+          "size": 1037560,
+          "sha512": "97836f15b7024ffbd72b6da12917c0f1439f981f991592bf58d779e9c550469e74d79fbc759daff1b919c161a73d1b57e869eb140ca786c947898b8aa3ba1f54",
+          "sha256": "07b77e385a24d3ff7f74e7951d322b52cd262400b461308387005a352ca98e2e",
+          "sha1": "4444558abac2236ea3127604a768b340ed9c7d94",
+          "md5": "8fe6cbd3e4d1e40f2c0574422c9f5d6a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-model",
+          "version": {
+            "requires": "2026.12.27"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-pitwall-2026.12.27.jar",
+          "url": "frc-pitwall-2026.12.27.jar",
+          "size": 1037560,
+          "sha512": "97836f15b7024ffbd72b6da12917c0f1439f981f991592bf58d779e9c550469e74d79fbc759daff1b919c161a73d1b57e869eb140ca786c947898b8aa3ba1f54",
+          "sha256": "07b77e385a24d3ff7f74e7951d322b52cd262400b461308387005a352ca98e2e",
+          "sha1": "4444558abac2236ea3127604a768b340ed9c7d94",
+          "md5": "8fe6cbd3e4d1e40f2c0574422c9f5d6a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-pitwall-2026.12.27-sources.jar",
+          "url": "frc-pitwall-2026.12.27-sources.jar",
+          "size": 717566,
+          "sha512": "5981dbc98f0c30f83e3b9176bc986a373ced0807aaf3bd8d1b65e8e24cf5f7ba6eeb7bf433ec27d500cb9cbe2f77713838d86181eb3459794580c339805cb6b8",
+          "sha256": "a299b03b3d686557a854b4b0e9ada9f0621c792b72564b426883302612eee8bb",
+          "sha1": "4b2ce6d45a3ee9374b2a0e68e88c47a52761aed9",
+          "md5": "3e55cb80eda13cb4d43345c0f6bf0033"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-pitwall-2026.12.27-javadoc.jar",
+          "url": "frc-pitwall-2026.12.27-javadoc.jar",
+          "size": 5059195,
+          "sha512": "9dc3923702cf5575f6895c2069d5efe691b6184873be487c0560b02f34be220e5ad96a4fc57f9fcaf13c3be228fe51f0445700fe690bbb8b4b548c4d2dcfaa02",
+          "sha256": "6b9e7df2b0fd07f856a9bb666c1bb5e585c632731f0728cea5ae75b0e704394d",
+          "sha1": "d5f3dd4e1958bcb74e7c187c00010be3608b37c8",
+          "md5": "7e01525ca508bb5c8db207c758f143f7"
+        }
+      ]
+    }
+  ]
+}
