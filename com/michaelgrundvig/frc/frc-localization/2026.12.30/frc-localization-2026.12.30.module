@@ -1,0 +1,234 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.michaelgrundvig.frc",
+    "module": "frc-localization",
+    "version": "2026.12.30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-model",
+          "version": {
+            "requires": "2026.12.30"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-localization-2026.12.30.jar",
+          "url": "frc-localization-2026.12.30.jar",
+          "size": 441164,
+          "sha512": "a693fae2f8d4d8f9fdaeb4b31e20a4c4c5a11bb88b07903693bfcd5e1c7fc1aded3c608dbddf24798112733371fe6ec42f8ab61eff9896bd593abbeed79011b3",
+          "sha256": "26b1b69fa8e9fc2924f13c7333d61fbac785fa57fa5407c870a486ebac85abfe",
+          "sha1": "c300dd90ce07d362026267c2a54f01740723f911",
+          "md5": "b317efa7db66bf27e5a0ca4a77f79ec1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-robot-model",
+          "version": {
+            "requires": "2026.12.30"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-localization-2026.12.30.jar",
+          "url": "frc-localization-2026.12.30.jar",
+          "size": 441164,
+          "sha512": "a693fae2f8d4d8f9fdaeb4b31e20a4c4c5a11bb88b07903693bfcd5e1c7fc1aded3c608dbddf24798112733371fe6ec42f8ab61eff9896bd593abbeed79011b3",
+          "sha256": "26b1b69fa8e9fc2924f13c7333d61fbac785fa57fa5407c870a486ebac85abfe",
+          "sha1": "c300dd90ce07d362026267c2a54f01740723f911",
+          "md5": "b317efa7db66bf27e5a0ca4a77f79ec1"
+        }
+      ]
+    },
+    {
+      "name": "testFixturesApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-localization",
+          "version": {
+            "requires": "2026.12.30"
+          }
+        },
+        {
+          "group": "org.junit",
+          "module": "junit-bom",
+          "version": {
+            "requires": "6.1.3"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api"
+        },
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.27.7"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-localization-2026.12.30-test-fixtures.jar",
+          "url": "frc-localization-2026.12.30-test-fixtures.jar",
+          "size": 31023,
+          "sha512": "8e432bcd0a6f854de3519187c889a6a3cb71de10e07d916d011f364f53c5221742a3ef6ca61a6ca56dc4b27ad08836c86c48e3aed7c75beddbd9e6680faa432f",
+          "sha256": "dd4e20e37cd3e02f58357ce29e7e88482f4dafcf0ae7cf94b91db2c770d7406b",
+          "sha1": "9fd2c3114289f63a3edc209483679d6e9c77aa9c",
+          "md5": "8792f52458362e7cd765bd9454df5ddc"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "name": "frc-localization-test-fixtures",
+          "version": "2026.12.30"
+        }
+      ]
+    },
+    {
+      "name": "testFixturesRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "module": "frc-localization",
+          "version": {
+            "requires": "2026.12.30"
+          }
+        },
+        {
+          "group": "org.junit",
+          "module": "junit-bom",
+          "version": {
+            "requires": "6.1.3"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api"
+        },
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.27.7"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "frc-localization-2026.12.30-test-fixtures.jar",
+          "url": "frc-localization-2026.12.30-test-fixtures.jar",
+          "size": 31023,
+          "sha512": "8e432bcd0a6f854de3519187c889a6a3cb71de10e07d916d011f364f53c5221742a3ef6ca61a6ca56dc4b27ad08836c86c48e3aed7c75beddbd9e6680faa432f",
+          "sha256": "dd4e20e37cd3e02f58357ce29e7e88482f4dafcf0ae7cf94b91db2c770d7406b",
+          "sha1": "9fd2c3114289f63a3edc209483679d6e9c77aa9c",
+          "md5": "8792f52458362e7cd765bd9454df5ddc"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "com.michaelgrundvig.frc",
+          "name": "frc-localization-test-fixtures",
+          "version": "2026.12.30"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-localization-2026.12.30-sources.jar",
+          "url": "frc-localization-2026.12.30-sources.jar",
+          "size": 280871,
+          "sha512": "9b7a80b29438ea881951b34670121cb445872e543786ac2b57715a79c878937a92a860a363a8f68a0566274fee6bd9adbabc6b75ed855c625f2474c94baff092",
+          "sha256": "559de8bb9199efb7426389f1cfdebd111d3a017d045e8bdcbfde763f2994e6dc",
+          "sha1": "4eee1547e749541aed93697e54a037613662f2bd",
+          "md5": "8abd9a504385f5e18102af57342e3cc6"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "frc-localization-2026.12.30-javadoc.jar",
+          "url": "frc-localization-2026.12.30-javadoc.jar",
+          "size": 4553607,
+          "sha512": "1d64f349b8846ff67d0403c27bd872d898be333a832fc609d43ba712fc397c93f935853f145b33a10312c9f6da57f0a0b0271cf9d3664b3a735a94747650c329",
+          "sha256": "6c7feb765f47b632ab2a3ab45a63b6e267b4d47f6bd1d079a98a932b034a5649",
+          "sha1": "ca1e8252fdea5fffeab36346fa239b02f2b8591f",
+          "md5": "b1624c48330b830654a83167ac6c3a35"
+        }
+      ]
+    }
+  ]
+}
